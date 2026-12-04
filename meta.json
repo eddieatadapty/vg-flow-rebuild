@@ -1,0 +1,16 @@
+{
+  "flows": [
+    {"channel": "Meta", "headline": "Stor VG-test av kunstige juletrær", "paywall_opens_on": "VG+ Måned, inside the test article", "note": "asks their tree budget and opens the test on the trees in their price range"},
+    {"channel": "Meta", "headline": "Stor test av årets pinnekjøtt", "paywall_opens_on": "VG+ Måned, under the 4.4 rating and readers’ reviews", "note": "asks what’s on their Christmas Eve table and turns on Godt alerts for it"},
+    {"channel": "Meta", "headline": "Celebrity Fight Night: Northug – Riise", "paywall_opens_on": "VG+ Måned next to VG+ Uke, “117 kr less than 4 weeks”", "note": "asks who wins on Saturday and sets a Sport alert for the fight"}
+  ],
+  "prices": {"monthly": "119 kr", "weekly": "59 kr", "trial": "none", "source": "In-App Purchases on the Norwegian App Store listing (VG+ Måned, VG+ Uke)"},
+  "today": {"text": "every one of the four Meta ads links to vg.no or tv.vg.no, and every install opens on the same front page", "source": "audit_frames"},
+  "ideas": [
+    {"n": 1, "title": "Open on the story the ad sold", "screen": "Arrive", "outcome": "CR +5–10%"},
+    {"n": 2, "title": "Ask for alerts with the topic they came for", "screen": "First win", "outcome": "CR +5–10%"},
+    {"n": 3, "title": "Offer VG+ where the reading stops", "screen": "Paywall", "outcome": "CR +10–20%"},
+    {"n": 4, "title": "Make the month the obvious choice", "screen": "Paywall", "outcome": "ARPU +10–15%"},
+    {"n": 5, "title": "Show your proof where they decide", "screen": "Paywall", "outcome": "CR +5–10%"}
+  ]
+}
